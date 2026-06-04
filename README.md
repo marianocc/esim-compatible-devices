@@ -36,12 +36,12 @@ Each entry groups one `brand` with a list of compatible `models`.
 Fetch the raw file directly:
 
 ```bash
-curl -s https://raw.githubusercontent.com/<owner>/esim-compatible-devices/main/devices.json
+curl -s https://raw.githubusercontent.com/marianocc/esim-compatible-devices/main/devices.json
 ```
 
 ```js
 const data = await fetch(
-  "https://raw.githubusercontent.com/<owner>/esim-compatible-devices/main/devices.json"
+  "https://raw.githubusercontent.com/marianocc/esim-compatible-devices/main/devices.json"
 ).then((r) => r.json());
 
 const supportsEsim = (query) =>
