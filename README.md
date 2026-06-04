@@ -1,0 +1,67 @@
+# eSIM Compatible Devices
+
+An open, regularly updated list of smartphones, tablets, and smartwatches that support **eSIM** technology — covering Apple, Samsung, Google, Xiaomi, OnePlus, OPPO, Honor, Motorola, Sony, and many more.
+
+The data is provided as a single machine-readable JSON file so anyone can reuse it in apps, websites, or tools.
+
+## 🔎 Looking for a searchable version?
+
+Use the **live, searchable device checker** at
+**[telcomia.com/compatible-devices](https://www.telcomia.com/compatible-devices)** — type your phone model and instantly see whether it supports eSIM.
+
+This dataset powers that page and is maintained by [Telcomia](https://www.telcomia.com), a travel eSIM and travel-intelligence platform.
+
+## 📦 Data
+
+The full dataset lives in [`devices.json`](./devices.json):
+
+```json
+{
+  "name": "eSIM Compatible Devices",
+  "source": "https://www.telcomia.com/compatible-devices",
+  "updated": "2026-06-04",
+  "devices": [
+    {
+      "brand": "Apple",
+      "models": ["iPhone 17 / 17 Air / 17 Pro / 17 Pro Max", "..."]
+    }
+  ]
+}
+```
+
+Each entry groups one `brand` with a list of compatible `models`.
+
+## 🚀 Usage
+
+Fetch the raw file directly:
+
+```bash
+curl -s https://raw.githubusercontent.com/<owner>/esim-compatible-devices/main/devices.json
+```
+
+```js
+const data = await fetch(
+  "https://raw.githubusercontent.com/<owner>/esim-compatible-devices/main/devices.json"
+).then((r) => r.json());
+
+const supportsEsim = (query) =>
+  data.devices.some((b) =>
+    b.models.some((m) => m.toLowerCase().includes(query.toLowerCase()))
+  );
+```
+
+## 🤝 Contributing
+
+Spotted a missing or newly released device? **Pull requests are welcome.** Add the model to the right brand in `devices.json` and open a PR.
+
+## ⚠️ Disclaimer
+
+This list is maintained on a best-effort basis and may not include every eSIM-capable device. If your device is not listed, check your phone's settings for an **"Add eSIM"** option — if it appears, your device supports eSIM.
+
+## 📄 License
+
+[MIT](./LICENSE) — free to use, copy, and redistribute, including commercially, with attribution.
+
+---
+
+Maintained by **[Telcomia OÜ](https://www.telcomia.com)**.

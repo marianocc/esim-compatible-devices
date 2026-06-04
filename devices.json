@@ -1,0 +1,190 @@
+{
+  "name": "eSIM Compatible Devices",
+  "description": "A regularly updated, open list of smartphones, tablets and smartwatches that support eSIM technology.",
+  "source": "https://www.telcomia.com/compatible-devices",
+  "updated": "2026-06-04",
+  "license": "MIT",
+  "devices": [
+    {
+      "brand": "Apple",
+      "models": [
+        "iPhone 17 / 17 Air / 17 Pro / 17 Pro Max",
+        "iPhone Air",
+        "iPhone 16e / 16 / 16 Plus / 16 Pro / 16 Pro Max",
+        "iPhone 15 / 15 Plus / 15 Pro / 15 Pro Max",
+        "iPhone 14 / 14 Plus / 14 Pro / 14 Pro Max",
+        "iPhone 13 / 13 Mini / 13 Pro / 13 Pro Max",
+        "iPhone 12 / 12 Mini / 12 Pro / 12 Pro Max",
+        "iPhone 11 / 11 Pro / 11 Pro Max",
+        "iPhone XS / XS Max / XR",
+        "iPhone SE (2nd gen) / SE (3rd gen)",
+        "iPad Pro 13\" (M4) / 11\" (M4) · Wi-Fi + Cellular",
+        "iPad Pro 12.9\" (3rd–6th gen) · Wi-Fi + Cellular",
+        "iPad Pro 11\" (3rd / 4th gen) · Wi-Fi + Cellular",
+        "iPad Air 11\" / 13\" (M2) · Wi-Fi + Cellular",
+        "iPad Air (3rd–5th gen) · Wi-Fi + Cellular",
+        "iPad (8th / 10th gen) · Wi-Fi + Cellular",
+        "iPad mini (5th / 6th gen) · Wi-Fi + Cellular"
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "models": [
+        "Galaxy S26 / S26+ / S26 Ultra",
+        "Galaxy S25 / S25+ / S25 Ultra / S25 Edge",
+        "Galaxy S24 / S24+ / S24 Ultra / S24 FE",
+        "Galaxy S23 / S23+ / S23 Ultra / S23 FE",
+        "Galaxy S22 / S22+ / S22 Ultra",
+        "Galaxy S21 / S21+ / S21 Ultra / S21 FE",
+        "Galaxy S20 / S20+ / S20 Ultra / S20 FE",
+        "Galaxy Z Fold 7 / 6 / 5 / 4 / 3 / 2",
+        "Galaxy Z TriFold",
+        "Galaxy Z Flip 7 / 7 FE / 6 / 5 / 4 / 3",
+        "Galaxy Z Flip / Flip 5G",
+        "Galaxy Note 20 / Note 20 Ultra",
+        "Galaxy A56 / A55 / A54 / A36 / A35 / A34 / A23 5G",
+        "Galaxy XCover7 Pro"
+      ]
+    },
+    {
+      "brand": "Google",
+      "models": [
+        "Pixel 10 / 10 Pro / 10 Pro XL / 10 Pro Fold",
+        "Pixel 9 / 9 Pro / 9 Pro XL / 9 Pro Fold / 9a",
+        "Pixel Fold",
+        "Pixel 8 / 8 Pro / 8a",
+        "Pixel 7 / 7 Pro / 7a",
+        "Pixel 6 / 6 Pro / 6a",
+        "Pixel 5 / 5a 5G",
+        "Pixel 4 / 4 XL / 4a / 4a 5G",
+        "Pixel 3 / 3 XL / 3a / 3a XL"
+      ]
+    },
+    {
+      "brand": "Xiaomi",
+      "models": [
+        "Xiaomi 15 / 15 Ultra / 15T / 15T Pro",
+        "Xiaomi 14 / 14 Pro / 14 Ultra / 14T / 14T Pro",
+        "Xiaomi 13 / 13 Pro / 13 Lite / 13T / 13T Pro",
+        "Xiaomi 12T Pro",
+        "Poco F8 Ultra / Poco X7",
+        "Redmi Note 14 Pro / 14 Pro 5G / 14 Pro+ / 14 Pro+ 5G",
+        "Redmi Note 13 Pro / 13 Pro+",
+        "Redmi Note 11 Pro 5G"
+      ]
+    },
+    {
+      "brand": "OnePlus",
+      "models": ["OnePlus 15 / 13T / 13R / 12 / 11 5G"]
+    },
+    {
+      "brand": "OPPO",
+      "models": [
+        "Find X9 / X9 Pro",
+        "Find N5 / N2 Flip",
+        "Find X5 / X5 Pro / X3 Pro",
+        "Reno15 / Reno15 FS / Reno15 Pro / Reno15 Pro Max",
+        "Reno14 / Reno14 Pro",
+        "Reno7 A / Reno5 A",
+        "A77 / A55s 5G / A5"
+      ]
+    },
+    {
+      "brand": "Honor",
+      "models": [
+        "Honor 400 / 400 Pro / 90",
+        "Magic8 Pro Air / Magic6 Pro / Magic5 Pro / Magic4 Pro"
+      ]
+    },
+    {
+      "brand": "Motorola",
+      "models": [
+        "Razr 60 / Razr 60 Ultra / Razr Fold",
+        "Razr+ (2025) / Razr (2025)",
+        "Razr 50 Ultra / Razr 40 Ultra",
+        "Razr 2022 / Razr 5G",
+        "Edge 60 / Edge 60 Fusion / Edge 60 Pro",
+        "Edge 40 / Edge 40 Neo / Edge 40 Pro",
+        "Edge+ / Edge+ (2022)",
+        "Moto G Power (2026) / G54 / G53 / G53 5G / G53Y 5G / G52J 5G"
+      ]
+    },
+    {
+      "brand": "Sony",
+      "models": [
+        "Xperia 1 VII / 1 V / 1 IV",
+        "Xperia 5 IV",
+        "Xperia 10 VI / 10 IV / 10 III Lite",
+        "Xperia Ace III"
+      ]
+    },
+    {
+      "brand": "Huawei",
+      "models": ["P40 / P40 Pro", "Mate 40 Pro"]
+    },
+    {
+      "brand": "Nothing",
+      "models": ["Phone (3) / Phone (3a) Pro"]
+    },
+    {
+      "brand": "vivo",
+      "models": [
+        "X300 / X300 Pro / X200 / X200s / X200T / X200 Pro",
+        "X100 Pro / X90 Pro",
+        "V50 / V40 / V29 / V29 Lite 5G"
+      ]
+    },
+    {
+      "brand": "realme",
+      "models": ["GT 7 / 14 Pro+"]
+    },
+    {
+      "brand": "Nokia",
+      "models": ["Nokia G60 5G / X30 5G / XR21"]
+    },
+    {
+      "brand": "Fairphone",
+      "models": ["Fairphone 4"]
+    },
+    {
+      "brand": "bq",
+      "models": ["Aquaris X2 / Aquaris X2 Pro"]
+    },
+    {
+      "brand": "Microsoft",
+      "models": ["Surface Pro 11 / Surface Pro 9 (5G)", "Surface Duo / Surface Duo 2"]
+    },
+    {
+      "brand": "Asus",
+      "models": ["Zenfone 12 Ultra", "ZenFone Max Pro M2 / M1"]
+    },
+    {
+      "brand": "TCL",
+      "models": ["TCL 60 XE NxtPaper", "NxtPaper 70 Pro"]
+    },
+    {
+      "brand": "Smartwatches (LTE)",
+      "models": [
+        "Apple Watch Series 3+ (Cellular)",
+        "Samsung Galaxy Watch4 / Watch4 Classic / Watch7 / Watch Ultra",
+        "OPPO Watch",
+        "Fossil Gen 5 LTE",
+        "Mobvoi TicWatch Pro 3 Cellular",
+        "Montblanc Summit 2+"
+      ]
+    },
+    {
+      "brand": "Rugged & Gaming",
+      "models": [
+        "nubia Flip2 (ZTE)",
+        "Gigaset GX4 Pro",
+        "DOOGEE V30",
+        "Energizer Hardcase H620S",
+        "Evolveo StrongPhone G9",
+        "Razer Edge 5G",
+        "Hammer Blade 5G / Blade 3 / Explorer Pro / Explorer / Construction",
+        "myPhone Now eSIM"
+      ]
+    }
+  ]
+}
