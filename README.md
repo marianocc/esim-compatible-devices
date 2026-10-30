@@ -1,6 +1,6 @@
 # eSIM Compatible Devices
 
-An open, regularly updated list of smartphones, tablets, and smartwatches that support **eSIM** technology — covering Apple, Samsung, Google, Xiaomi, OnePlus, OPPO, Honor, Motorola, Sony, and many more.
+An open, regularly updated list of smartphones, tablets and laptops that support **eSIM** technology — covering Apple, Samsung, Google, Xiaomi, OnePlus, OPPO, realme, Honor, Huawei, Motorola, Sony, vivo, Nothing, Fairphone and more — including the regional exceptions that matter (for example, many models sold in mainland China or Hong Kong have no eSIM).
 
 The data is provided as a single machine-readable JSON file so anyone can reuse it in apps, websites, or tools.
 
@@ -19,17 +19,19 @@ The full dataset lives in [`devices.json`](./devices.json):
 {
   "name": "eSIM Compatible Devices",
   "source": "https://www.telcomia.com/compatible-devices",
-  "updated": "2026-06-04",
+  "updated": "2026-10-30",
   "devices": [
     {
       "brand": "Apple",
-      "models": ["iPhone 17 / 17 Air / 17 Pro / 17 Pro Max", "..."]
+      "models": ["iPhone 18 Pro / 18 Pro Max / iPhone Duo", "..."]
     }
   ]
 }
 ```
 
-Each entry groups one `brand` with a list of compatible `models`.
+Each entry groups one `brand` with a list of compatible `models`. Regional limits are noted in brackets, e.g. `(not mainland China models)` or `(Japan models only)`.
+
+Last full audit: **30 October 2026**, against manufacturers' official specifications and support pages.
 
 ## 🚀 Usage
 
@@ -56,7 +58,7 @@ Spotted a missing or newly released device? **Pull requests are welcome.** Add t
 
 ## ⚠️ Disclaimer
 
-This list is maintained on a best-effort basis and may not include every eSIM-capable device. If your device is not listed, check your phone's settings for an **"Add eSIM"** option — if it appears, your device supports eSIM.
+This list is maintained on a best-effort basis and may not include every eSIM-capable device. The quickest check on any phone: dial **\*#06#** — if an **EID** number appears, the phone supports eSIM. The phone must also be unlocked (not tied to a carrier). Smartwatches with LTE use your carrier's phone plan and cannot take a travel eSIM.
 
 ## 📄 License
 

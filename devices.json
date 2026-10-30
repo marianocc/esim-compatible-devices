@@ -1,189 +1,226 @@
 {
   "name": "eSIM Compatible Devices",
-  "description": "A regularly updated, open list of smartphones, tablets and smartwatches that support eSIM technology.",
+  "description": "A regularly updated, open list of smartphones, tablets and laptops that support eSIM technology, with regional exceptions.",
   "source": "https://www.telcomia.com/compatible-devices",
-  "updated": "2026-06-04",
+  "updated": "2026-10-30",
   "license": "MIT",
   "devices": [
     {
       "brand": "Apple",
       "models": [
-        "iPhone 17 / 17 Air / 17 Pro / 17 Pro Max",
-        "iPhone Air",
-        "iPhone 16e / 16 / 16 Plus / 16 Pro / 16 Pro Max",
-        "iPhone 15 / 15 Plus / 15 Pro / 15 Pro Max",
-        "iPhone 14 / 14 Plus / 14 Pro / 14 Pro Max",
-        "iPhone 13 / 13 Mini / 13 Pro / 13 Pro Max",
-        "iPhone 12 / 12 Mini / 12 Pro / 12 Pro Max",
-        "iPhone 11 / 11 Pro / 11 Pro Max",
-        "iPhone XS / XS Max / XR",
-        "iPhone SE (2nd gen) / SE (3rd gen)",
-        "iPad Pro 13\" (M4) / 11\" (M4) · Wi-Fi + Cellular",
-        "iPad Pro 12.9\" (3rd–6th gen) · Wi-Fi + Cellular",
-        "iPad Pro 11\" (3rd / 4th gen) · Wi-Fi + Cellular",
-        "iPad Air 11\" / 13\" (M2) · Wi-Fi + Cellular",
+        "iPhone 18 Pro / 18 Pro Max / iPhone Duo",
+        "iPhone Air / iPhone 17e",
+        "iPhone 17 / 17 Pro / 17 Pro Max (not mainland China models)",
+        "iPhone 16e / 16 / 16 Plus / 16 Pro / 16 Pro Max (not mainland China models; 16 to 16 Pro Max also not Hong Kong or Macao)",
+        "iPhone 15 / 15 Plus / 15 Pro / 15 Pro Max (not China, Hong Kong or Macao models)",
+        "iPhone 14 / 14 Plus / 14 Pro / 14 Pro Max (not China, Hong Kong or Macao models)",
+        "iPhone 13 / 13 mini / 13 Pro / 13 Pro Max (not mainland China models; in Hong Kong and Macao only 13 mini)",
+        "iPhone 12 / 12 mini / 12 Pro / 12 Pro Max (not mainland China models; in Hong Kong and Macao only 12 mini)",
+        "iPhone 11 / 11 Pro / 11 Pro Max (not China, Hong Kong or Macao models)",
+        "iPhone XS / XS Max / XR (not mainland China models; in Hong Kong and Macao only XS)",
+        "iPhone SE (2nd gen) / SE (3rd gen) (not mainland China models)",
+        "iPad Pro 11\" / 13\" (M4, M5) · Wi-Fi + Cellular",
+        "iPad Pro 11\" (1st–4th gen) / 12.9\" (3rd–6th gen) · Wi-Fi + Cellular",
+        "iPad Air 11\" / 13\" (M2, M3, M4) · Wi-Fi + Cellular",
         "iPad Air (3rd–5th gen) · Wi-Fi + Cellular",
-        "iPad (8th / 10th gen) · Wi-Fi + Cellular",
-        "iPad mini (5th / 6th gen) · Wi-Fi + Cellular"
+        "iPad (7th–10th gen) / iPad (A16) · Wi-Fi + Cellular",
+        "iPad mini (5th / 6th gen) / iPad mini (A17 Pro) / iPad mini (A20 Pro) · Wi-Fi + Cellular"
       ]
     },
     {
       "brand": "Samsung",
       "models": [
-        "Galaxy S26 / S26+ / S26 Ultra",
-        "Galaxy S25 / S25+ / S25 Ultra / S25 Edge",
-        "Galaxy S24 / S24+ / S24 Ultra / S24 FE",
-        "Galaxy S23 / S23+ / S23 Ultra / S23 FE",
-        "Galaxy S22 / S22+ / S22 Ultra",
-        "Galaxy S21 / S21+ / S21 Ultra / S21 FE",
-        "Galaxy S20 / S20+ / S20 Ultra / S20 FE",
-        "Galaxy Z Fold 7 / 6 / 5 / 4 / 3 / 2",
-        "Galaxy Z TriFold",
-        "Galaxy Z Flip 7 / 7 FE / 6 / 5 / 4 / 3",
-        "Galaxy Z Flip / Flip 5G",
-        "Galaxy Note 20 / Note 20 Ultra",
-        "Galaxy A56 / A55 / A54 / A36 / A35 / A34 / A23 5G",
-        "Galaxy XCover7 Pro"
+        "Galaxy S26 / S26+ / S26 Ultra / S26 FE (not mainland China models)",
+        "Galaxy S25 / S25+ / S25 Ultra / S25 Edge / S25 FE (not China or Hong Kong models)",
+        "Galaxy S24 / S24+ / S24 Ultra / S24 FE (not China or Hong Kong models)",
+        "Galaxy S23 / S23+ / S23 Ultra / S23 FE (not China or Hong Kong models)",
+        "Galaxy S22 / S22+ / S22 Ultra (not Korea, China or Hong Kong models)",
+        "Galaxy S21 / S21+ / S21 Ultra (not Korea, China or Hong Kong models)",
+        "Galaxy S20 / S20+ / S20 Ultra (not US carrier, Korea, China or Hong Kong models)",
+        "Galaxy Note20 / Note20 Ultra (not Korea, China or Hong Kong models)",
+        "Galaxy Z Fold8 / Z Fold8 Ultra / Z Flip8",
+        "Galaxy Z Fold7 / Z Flip7 / Z Flip7 FE / Z TriFold (not China or Hong Kong models)",
+        "Galaxy Z Fold6 / Z Flip6 (not China or Hong Kong models)",
+        "Galaxy Z Fold5 / Fold4 / Fold3 / Fold2 / Galaxy Fold (not China or Hong Kong models)",
+        "Galaxy Z Flip5 / Flip4 / Flip3 / Flip 5G / Z Flip (not China or Hong Kong models)",
+        "Galaxy A57 / A56 / A55 / A54 / A37 / A36 / A35 (depends on the country of purchase)",
+        "Galaxy A25 5G / A23 5G (Japan models only)",
+        "Galaxy A27 / A26 / A17 5G / A16 5G (North America models only)",
+        "Galaxy XCover7 / XCover7 Pro / XCover6 Pro (XCover6 Pro: North America only)",
+        "Galaxy Tab S11 / S11 Ultra / S10+ / S10 Ultra / S10 FE / S10 FE+ (5G/LTE models)",
+        "Galaxy Tab S9 / S9+ / S9 Ultra / S9 FE / S9 FE+ / Tab Active5 / Active5 Pro (5G/LTE models)"
       ]
     },
     {
       "brand": "Google",
       "models": [
-        "Pixel 10 / 10 Pro / 10 Pro XL / 10 Pro Fold",
+        "Pixel 11 / 11 Pro / 11 Pro XL / 11 Pro Fold",
+        "Pixel 10 / 10 Pro / 10 Pro XL / 10 Pro Fold / 10a",
         "Pixel 9 / 9 Pro / 9 Pro XL / 9 Pro Fold / 9a",
-        "Pixel Fold",
-        "Pixel 8 / 8 Pro / 8a",
+        "Pixel 8 / 8 Pro / 8a / Pixel Fold",
         "Pixel 7 / 7 Pro / 7a",
         "Pixel 6 / 6 Pro / 6a",
         "Pixel 5 / 5a 5G",
         "Pixel 4 / 4 XL / 4a / 4a 5G",
-        "Pixel 3 / 3 XL / 3a / 3a XL"
+        "Pixel 3a / 3a XL (not Verizon or Japan models)",
+        "Pixel 3 / 3 XL (not Australia, Taiwan, Japan or most US/Canada carrier models)",
+        "Pixel 2 (Google Fi models only)"
       ]
     },
     {
-      "brand": "Xiaomi",
+      "brand": "Xiaomi · Redmi · POCO (global models)",
       "models": [
+        "Xiaomi 17 / 17 Ultra / 17T / 17T Pro",
         "Xiaomi 15 / 15 Ultra / 15T / 15T Pro",
-        "Xiaomi 14 / 14 Pro / 14 Ultra / 14T / 14T Pro",
-        "Xiaomi 13 / 13 Pro / 13 Lite / 13T / 13T Pro",
-        "Xiaomi 12T Pro",
-        "Poco F8 Ultra / Poco X7",
-        "Redmi Note 14 Pro / 14 Pro 5G / 14 Pro+ / 14 Pro+ 5G",
-        "Redmi Note 13 Pro / 13 Pro+",
-        "Redmi Note 11 Pro 5G"
+        "Xiaomi 14 / 14T / 14T Pro",
+        "Xiaomi 13 / 13 Pro / 13 Lite / 13T / 13T Pro / 12T Pro",
+        "Redmi Note 17 Pro 5G / 17 Pro Max 5G",
+        "Redmi Note 15 Pro 5G / 15 Pro+ 5G",
+        "Redmi Note 14 Pro 5G / 14 Pro+ 5G",
+        "Redmi Note 13 Pro 5G / 13 Pro+ 5G",
+        "POCO F9 Pro / F9 Ultra / F8 Pro / F8 Ultra",
+        "POCO X8 Pro Max / X7"
       ]
     },
     {
       "brand": "OnePlus",
-      "models": ["OnePlus 15 / 13T / 13R / 12 / 11 5G"]
+      "models": [
+        "OnePlus 15 / 13 / 12 / 11 / Open",
+        "OnePlus 13s (India) / 15R (US models only)"
+      ]
     },
     {
       "brand": "OPPO",
       "models": [
-        "Find X9 / X9 Pro",
-        "Find N5 / N2 Flip",
-        "Find X5 / X5 Pro / X3 Pro",
-        "Reno15 / Reno15 FS / Reno15 Pro / Reno15 Pro Max",
-        "Reno14 / Reno14 Pro",
-        "Reno7 A / Reno5 A",
-        "A77 / A55s 5G / A5"
+        "Find X10 / X10 Pro Max",
+        "Find X9 / X9 Pro / X9 Ultra / X8 Pro",
+        "Find X5 / X5 Pro / X3 Pro (eSIM depends on the carrier)",
+        "Find N2 Flip / Find N5 (Asia)",
+        "Reno16 / 16 F / 16 FS / 16 Pro",
+        "Reno15 / 15 F / 15 FS / 15 Pro / 15 Pro Max (Asia)",
+        "Reno14 / 14 F 5G / 14 FS 5G / 14 Pro (Asia)",
+        "Reno13 / 13 F 5G / 13 FS 5G"
       ]
     },
     {
-      "brand": "Honor",
+      "brand": "realme",
       "models": [
-        "Honor 400 / 400 Pro / 90",
-        "Magic8 Pro Air / Magic6 Pro / Magic5 Pro / Magic4 Pro"
+        "GT 8 Pro / GT 7 (European models)",
+        "realme 16 5G / 16 Pro 5G / 16 Pro+ 5G (European models)"
+      ]
+    },
+    {
+      "brand": "Honor (global models)",
+      "models": [
+        "Magic8 Pro / Magic8 Lite / Magic7 Pro / Magic7 Lite",
+        "Magic6 Pro / Magic5 Pro / Magic4 Pro",
+        "Magic V5 / V3 / V2 / Vs",
+        "Honor 600 / 600 Pro / 600 Lite / 400 / 400 Pro / 400 Lite",
+        "Honor 200 / 200 Pro / 90",
+        "Honor X9d / X9c / X8c"
+      ]
+    },
+    {
+      "brand": "Huawei (European models)",
+      "models": [
+        "Pura 90s Pro Max / Pura 80 Pro / Pura 80 Ultra",
+        "Pura 70 Pro (12GB + 512GB dual SIM)",
+        "P40 / P40 Pro / Mate 40 Pro"
       ]
     },
     {
       "brand": "Motorola",
       "models": [
-        "Razr 60 / Razr 60 Ultra / Razr Fold",
-        "Razr+ (2025) / Razr (2025)",
-        "Razr 50 Ultra / Razr 40 Ultra",
-        "Razr 2022 / Razr 5G",
-        "Edge 60 / Edge 60 Fusion / Edge 60 Pro",
-        "Edge 40 / Edge 40 Neo / Edge 40 Pro",
-        "Edge+ / Edge+ (2022)",
-        "Moto G Power (2026) / G54 / G53 / G53 5G / G53Y 5G / G52J 5G"
+        "Razr 2026 / Razr+ 2026 / Razr Ultra 2026 / Razr 70 / 70+ / 70 Ultra",
+        "Razr 2025 / Razr+ 2025 / Razr Ultra 2025 / Razr 60 / 60 Ultra / Razr Fold",
+        "Razr 2024 / Razr+ 2024 / Razr 50 / 50 Ultra / Razr 40 / 40 Ultra",
+        "Razr 2022 / Razr 5G / Razr 2019",
+        "Edge 70 / 70 Pro / 70 Fusion / 70 Fusion+ / 70 Max / Edge (2026) / Signature",
+        "Edge 60 / 60 Pro / 60 Fusion / 60 Stylus / 60 Neo / Edge (2025) / ThinkPhone 25",
+        "Edge 50 / 50 Pro / 50 Fusion / 50 Ultra / 50 Neo / Edge (2024)",
+        "Edge 40 / 40 Pro / 40 Neo / Edge (2023) / Edge+ (2023) / Edge (2022)",
+        "Moto G87 / G77 / G67 / G57 Power / G37 / G37 Power / G (2026) / G Play (2026) / G Power (2026) / G Stylus (2026)",
+        "Moto G86 / G86 Power / G56 / G (2025) / G Power (2025) / G Stylus 5G (2025)",
+        "Moto G85 / G75 / G55 / G35 / G34 5G / G (2024) / G Power (2024) / G Stylus 5G (2024)",
+        "Moto G54 / G54 Power / G53 5G / g53y 5G / g53j 5G"
       ]
     },
     {
       "brand": "Sony",
       "models": [
-        "Xperia 1 VII / 1 V / 1 IV",
-        "Xperia 5 IV",
-        "Xperia 10 VI / 10 IV / 10 III Lite",
-        "Xperia Ace III"
+        "Xperia 1 VIII / 1 VII / 1 VI / 1 V / 1 IV",
+        "Xperia 5 V / 5 IV",
+        "Xperia 10 VIII / 10 VII / 10 VI / 10 V / 10 IV",
+        "Xperia 10 III Lite / Ace III (Japan)"
       ]
-    },
-    {
-      "brand": "Huawei",
-      "models": ["P40 / P40 Pro", "Mate 40 Pro"]
-    },
-    {
-      "brand": "Nothing",
-      "models": ["Phone (3) / Phone (3a) Pro"]
     },
     {
       "brand": "vivo",
       "models": [
-        "X300 / X300 Pro / X200 / X200s / X200T / X200 Pro",
-        "X100 Pro / X90 Pro",
-        "V50 / V40 / V29 / V29 Lite 5G"
+        "X300 / X300 Pro / X300 FE / X300 Ultra",
+        "X500 Pro / X500 Pro Max / X Fold6",
+        "X200 Pro / X200 FE / X90 Pro",
+        "V70 / V70 Lite 5G / V50 / V29 / V29 Lite 5G",
+        "X200T / X100 Pro (India)"
       ]
     },
     {
-      "brand": "realme",
-      "models": ["GT 7 / 14 Pro+"]
-    },
-    {
-      "brand": "Nokia",
-      "models": ["Nokia G60 5G / X30 5G / XR21"]
+      "brand": "Nothing",
+      "models": [
+        "Phone (3) / Phone (3a) Pro / Phone (4a) Pro",
+        "Phone (3a) / (4a) / (4b) / CMF Phone 2 Pro (Japan models only)"
+      ]
     },
     {
       "brand": "Fairphone",
-      "models": ["Fairphone 4"]
-    },
-    {
-      "brand": "bq",
-      "models": ["Aquaris X2 / Aquaris X2 Pro"]
-    },
-    {
-      "brand": "Microsoft",
-      "models": ["Surface Pro 11 / Surface Pro 9 (5G)", "Surface Duo / Surface Duo 2"]
-    },
-    {
-      "brand": "Asus",
-      "models": ["Zenfone 12 Ultra", "ZenFone Max Pro M2 / M1"]
-    },
-    {
-      "brand": "TCL",
-      "models": ["TCL 60 XE NxtPaper", "NxtPaper 70 Pro"]
-    },
-    {
-      "brand": "Smartwatches (LTE)",
       "models": [
-        "Apple Watch Series 3+ (Cellular)",
-        "Samsung Galaxy Watch4 / Watch4 Classic / Watch7 / Watch Ultra",
-        "OPPO Watch",
-        "Fossil Gen 5 LTE",
-        "Mobvoi TicWatch Pro 3 Cellular",
-        "Montblanc Summit 2+"
+        "Fairphone 6+ / 6 / 5 / 4 (Fairphone 4: Android 13 or later)"
       ]
     },
     {
-      "brand": "Rugged & Gaming",
+      "brand": "Nokia · HMD",
       "models": [
-        "nubia Flip2 (ZTE)",
-        "Gigaset GX4 Pro",
+        "Nokia XR21 / X30 5G / G60 5G",
+        "HMD Skyline / Fusion / Fuse / Barça Fusion / XR21 / Terra M"
+      ]
+    },
+    {
+      "brand": "Asus",
+      "models": [
+        "Zenfone 12 Ultra"
+      ]
+    },
+    {
+      "brand": "TCL",
+      "models": [
+        "TCL 60 / NxtPaper 70 Pro / NxtPaper 60 Ultra / P80 Pro / P80 Ultra",
+        "TCL 50 5G / 50 NxtPaper / 50 Pro NxtPaper",
+        "TCL 40 XL / 60 XE NxtPaper 5G (North America)"
+      ]
+    },
+    {
+      "brand": "Microsoft",
+      "models": [
+        "Surface Pro (11th Edition) 5G / Pro 5G (12th Edition) / Pro 10 5G / Pro 9 5G",
+        "Surface Pro 8 LTE / Pro 7+ LTE / Pro (5th gen) LTE / Pro X",
+        "Surface Laptop 5G / Surface Go 3 LTE",
+        "Surface Duo / Duo 2"
+      ]
+    },
+    {
+      "brand": "Rugged & others",
+      "models": [
+        "Gigaset GX4 PRO / GX6 / GX6 PRO",
         "DOOGEE V30",
-        "Energizer Hardcase H620S",
+        "Hammer Explorer Pro / Blade 3 / Construction · myPhone Now eSIM",
         "Evolveo StrongPhone G9",
-        "Razer Edge 5G",
-        "Hammer Blade 5G / Blade 3 / Explorer Pro / Explorer / Construction",
-        "myPhone Now eSIM"
+        "nubia Flip 2 (Japan)"
+      ]
+    },
+    {
+      "brand": "Smartwatches (carrier plans only)",
+      "models": [
+        "Apple Watch GPS + Cellular, Galaxy Watch LTE and other LTE watches use your carrier's phone plan, not a travel eSIM"
       ]
     }
   ]
